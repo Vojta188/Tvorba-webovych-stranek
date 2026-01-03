@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Počítačové sítě</title>
+  <meta name="description" content="Web o počítačových sítích">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Počítačové sítě</h1>
+  <p>Základní přehled počítačových sítí</p>
+</header>
+
+<nav>
+  <a href="#uvod">Úvod</a>
+  <a href="#typy">Typy sítí</a>
+  <a href="#zarizeni">Zařízení</a>
+  <a href="#protokoly">Protokoly</a>
+  <a href="#vrstvy">Vrstvy</a>
+</nav>
+
+<main>
+  <section id="uvod" class="wide">
+    <h2>Úvod</h2>
+    <p>Počítačová síť je propojení více zařízení, která mezi sebou komunikují a sdílejí data. Sítě jsou základem internetu i moderních informačních systémů.</p>
+  </section>
+
+  <section id="typy">
+    <h2>Typy sítí</h2>
+    <div class="cards">
+      <div class="card"><strong>LAN</strong><br>Lokální síť (domov, škola)</div>
+      <div class="card"><strong>MAN</strong><br>Městská síť</div>
+      <div class="card"><strong>WAN</strong><br>Rozsáhlá síť (internet)</div>
+    </div>
+  </section>
+
+  <section id="zarizeni">
+    <h2>Síťová zařízení</h2>
+    <ul>
+      <li>Router</li>
+      <li>Switch</li>
+      <li>Access Point</li>
+      <li>Server</li>
+    </ul>
+  </section>
+
+  <section id="protokoly">
+    <h2>Síťové protokoly</h2>
+    <table>
+      <tr>
+        <th>Protokol</th>
+        <th>Popis</th>
+      </tr>
+      <tr>
+        <td>TCP/IP</td>
+        <td>Základ komunikace na internetu</td>
+      </tr>
+      <tr>
+        <td>HTTP</td>
+        <td>Přenos webových stránek</td>
+      </tr>
+      <tr>
+        <td>FTP</td>
+        <td>Přenos souborů</td>
+      </tr>
+    </table>
+  </section>
+
+  <section id="vrstvy" class="wide">
+  <h2>Síťové vrstvy - OSI model</h2>
+  <p>
+    OSI model popisuje komunikaci v počítačových
+    sítích pomocí sedmi vrstev. Každá vrstva má přesně danou úlohu.
+  </p>
+
+  <table>
+    <tr>
+      <th>Číslo</th>
+      <th>Vrstva</th>
+      <th>Funkce</th>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Aplikační</td>
+      <td>Komunikace s uživatelem (HTTP, FTP, SMTP)</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Prezentační</td>
+      <td>Formátování, šifrování a komprese dat</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Relační</td>
+      <td>Navazování a ukončování spojení</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Transportní</td>
+      <td>Spolehlivý přenos dat (TCP, UDP)</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Síťová</td>
+      <td>Směrování paketů, IP adresy</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Linková</td>
+      <td>Přenos rámců, MAC adresy</td>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>Fyzická</td>
+      <td>Kabely, konektory, elektrické signály</td>
+    </tr>
+  </table>
+</section>
+
+<section class="wide">
+  <h2>Ukázky počítačových sítí</h2>
+
+  <div class="image">
+    <img src="https://cdn.pixabay.com/photo/2015/08/31/14/48/network-915569_1280.jpg"
+         alt="Router">
+    <img src="https://cdn.pixabay.com/photo/2018/12/09/05/07/network-3864383_1280.jpg"
+         alt="Optická síť">
+    <img src="https://cdn.pixabay.com/photo/2018/04/04/18/58/lan-3290669_1280.jpg"
+         alt="Kabel">
+  </div>
+</section>
+</main>
+
+<footer>
+   <p>Použité zdroje:</p>
+   <p>https://cs.wikipedia.org/wiki/Po%C4%8D%C3%ADta%C4%8Dov%C3%A1_s%C3%AD%C5%A5</p> 
+  <p>Obrázky odkazy: </p>
+  <p>https://cdn.pixabay.com/photo/2018/12/09/05/07/network-3864383_1280.jpg</p>
+  <p>https://cdn.pixabay.com/photo/2015/08/31/14/48/network-915569_1280.jpg</p>
+  <p>https://cdn.pixabay.com/photo/2018/04/04/18/58/lan-3290669_1280.jpg</p>
+  
+</footer>
+
+</body>
+</html>
